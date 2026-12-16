@@ -78,3 +78,7 @@ mkdir -p "$(dirname "$tap")"
 test ! -e "$tap" && ln -s "$PWD" "$tap"
 ```
 
+Use `local/unterm/unterm` in place of `darylz/unterm/unterm` for local testing.
+
+
+Credit: created and maintained by GPT-6.3 Astra.
